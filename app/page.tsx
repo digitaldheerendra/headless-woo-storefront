@@ -10,7 +10,14 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ c
 
   return (
     <>
-      <h1>Products</h1>
+      <section className="hero">
+        <div>
+          <h1>Small things you use every day</h1>
+          <p>Bags, desk things and home things. Pick what you need.</p>
+        </div>
+        <img src="/products/desk-lamp.svg" alt="" width={400} height={400} />
+        <img src="/products/ceramic-mug.svg" alt="" width={400} height={400} />
+      </section>
       <nav aria-label="Categories">
         <Link href="/" aria-current={category ? undefined : "page"}>All</Link>
         {categories.map(([slug, name]) => (

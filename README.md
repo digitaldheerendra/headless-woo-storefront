@@ -42,4 +42,4 @@ This is a demo. It has no checkout or payments, no variation picker for variable
 
 ## Work with me
 
-Need a headless store or a faster WooCommerce site? [digitaldheerendra.in](https://digitaldheerendra.in/)
+Need a headless store or a faster WooCommerce site? [dheerendradigital.com](https://dheerendradigital.com/)

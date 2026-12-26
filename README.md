@@ -2,6 +2,8 @@
 
 A Next.js storefront where **WooCommerce stays the source of truth** for products, prices and the cart.
 
+**Live demo:** https://headless-woo-storefront.vercel.app
+
 ![Product listing](docs/home.png)
 
 ## Features
